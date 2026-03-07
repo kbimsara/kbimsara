@@ -14,7 +14,6 @@
 - Working as a **Full-Stack Developer** with experience in web, mobile, and cloud
 - Passionate about building scalable SaaS applications and cloud infrastructure
 - Self-taught — always exploring new technologies and frameworks
-- Based in **Kalutara, Sri Lanka**
 
 **Portfolio:** [kbimsara.github.io](https://kbimsara.github.io/myportfolio.github.io)
 
