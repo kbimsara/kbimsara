@@ -15,7 +15,7 @@
 - Passionate about building scalable SaaS applications and cloud infrastructure
 - Self-taught — always exploring new technologies and frameworks
 
-**Portfolio:** [kbimsara.github.io](https://kbimsara.github.io/myportfolio.github.io)](https://new-portfolio-one-psi.vercel.app/)
+**Portfolio:** https://new-portfolio-one-psi.vercel.app/
 
 ---
 
