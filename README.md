@@ -15,7 +15,7 @@
 - Passionate about building scalable SaaS applications and cloud infrastructure
 - Self-taught — always exploring new technologies and frameworks
 
-**Portfolio:** https://new-portfolio-one-psi.vercel.app/
+**Portfolio:** [www.kavindubimsara.dev](https://www.kavindubimsara.dev/)
 
 ---
 
