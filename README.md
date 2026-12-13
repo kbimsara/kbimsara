@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Kavindu%20Bimsara&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Associate%20DevOps%20Engineer%20%7C%20Cloud%20%26%20IaC%20%7C%20Full-Stack%20Engineer&descAlignY=55&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Kavindu%20Bimsara&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=DevOps%20%26%20Cloud%20%7C%20Terraform%20IaC%20%7C%20Full-Stack%20Engineer&descAlignY=55&descSize=16" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=6AD3F7&center=true&vCenter=true&width=680&lines=Associate+DevOps+Engineer+%40+Behaviol;Cloud+Infrastructure+%26+Terraform+IaC+(GCP+%2F+AWS);Kubernetes+%7C+Docker+%7C+CI%2FCD+%7C+Observability;Full-Stack+Engineer+(Next.js+%7C+Node.js+%7C+FastAPI);B.Sc.+(Hons)+Software+Engineering+%40+SLTC)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=6AD3F7&center=true&vCenter=true&width=680&lines=DevOps+%26+Cloud+Infrastructure+Engineer;Terraform+IaC+(GCP+%2F+AWS)+%7C+Kubernetes+%7C+Docker;CI%2FCD+Automation+%26+Observability;Full-Stack+Engineer+(Next.js+%7C+Node.js+%7C+FastAPI);Applied+AI+%26+Scalable+Web+Systems)](https://git.io/typing-svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-kavindubimsara.dev-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://www.kavindubimsara.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-kavidu--bimsara-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kavidu-bimsara)
@@ -16,11 +16,10 @@
 
 > *An engineer who cares about both the code and where it runs.*
 
-- **Associate DevOps Engineer** at **Behaviol Pty Ltd** — leading application containerization, Google Cloud infrastructure provisioning with Terraform, and automated CI/CD delivery.
-- **B.Sc. (Hons) in Software Engineering** undergraduate at **SLTC Research University**, Sri Lanka *(Certificate in DevOps Master Program, 2025)*.
-- Day-to-day focus on **Docker, Kubernetes (GCP), AWS, Terraform IaC, GitHub Actions, Jenkins, Prometheus, and Grafana**.
-- Outside of cloud infrastructure, I build full-stack & applied AI applications using **Next.js, TypeScript, Node.js, and Python FastAPI**.
-- Based in **Kalutara, Sri Lanka** — open to DevOps, Cloud Infrastructure, and Full-Stack Engineering collaborations.
+- **DevOps & Cloud** — Containerization with Docker, Kubernetes on GCP, AWS, Terraform IaC, CI/CD (GitHub Actions, Jenkins), and observability (Prometheus, Grafana).
+- **Full-Stack & Applied AI** — Building scalable web/mobile applications and APIs with Next.js, TypeScript, Node.js, Python FastAPI, and ML/LLM integrations.
+- **Education** — B.Sc. (Hons) in Software Engineering at **SLTC Research University**, Sri Lanka *(DevOps Master Program, 2025)*.
+- Based in **Kalutara, Sri Lanka** — open to DevOps, Cloud Infrastructure, and Full-Stack Engineering work.
 
 ---
 
@@ -32,16 +31,6 @@
 | **Containers & Kubernetes** | Packaging lean **Docker** builds and managing reliable, scalable deployments on **Kubernetes** clusters. |
 | **CI/CD & Observability** | Automating build, test, and release pipelines with **GitHub Actions, Jenkins, and Bash**, paired with **Prometheus & Grafana** monitoring. |
 | **Full-Stack & Applied AI** | Engineering production web/mobile apps and APIs with **Next.js, TypeScript, Node.js, FastAPI**, and LLM/ML integrations. |
-
----
-
-## Experience
-
-| Role | Organization | Period | Highlights |
-|---|---|---|---|
-| **Associate DevOps Engineer** | Behaviol Pty Ltd | May 2026 – Present | Containerization, GCP Terraform IaC, Kubernetes deployments, automated CI/CD |
-| **Intern DevOps Engineer** | Behaviol Pty Ltd | Nov 2025 – May 2026 | Built CI/CD pipelines (GitHub Actions, Jenkins), IaC modules, Bash automation, Prometheus & Grafana dashboards |
-| **Software Developer Trainee** | Mahapola Ports & Maritime Academy | Jul 2022 – Jan 2023 | Relational SQL database design, PHP/JavaScript/Ajax internal web apps |
 
 ---
 
