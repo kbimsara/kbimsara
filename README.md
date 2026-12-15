@@ -4,16 +4,26 @@
 
 ## Kavindu Bimsara
 
-Undergraduate Student | Software Developer | Cloud, DevOps & Automation | Full-Stack.
-The sky above is the sky over Kalutara right now. The garden grows with my contributions: one plant a week, taller when I ship more.
+**DevOps, Cloud &amp; Full-Stack Engineer** · Software Engineering Undergraduate at **SLTC Research University**.
+Architecting declarative cloud infrastructure on **GCP &amp; AWS** with Terraform, containerized workloads on **Docker &amp; Kubernetes**, automated **CI/CD** pipelines with observability, and production web &amp; applied AI systems.
+*The sky above mirrors real-time weather in Kalutara; each plant in the garden represents a week of shipped code.*
 
-[GitHub](https://github.com/kbimsara) · [Website](https://kbimsara.dev/) · [LinkedIn](https://linkedin.com/in/kavidu-bimsara) · [Email](mailto:info.kbimsara@gmail.com)
+[Portfolio](https://kbimsara.dev/) · [GitHub](https://github.com/kbimsara) · [LinkedIn](https://linkedin.com/in/kavidu-bimsara) · [Email](mailto:info.kbimsara@gmail.com) · [Stack Overflow](https://stackoverflow.com/users/17132000)
+
+<p align="center">
+  <img src="./assets/telemetry.svg" width="100%" alt="Engineering Telemetry — Live GitHub Metrics" />
+</p>
+
+<p align="center">
+  <img src="./assets/core-stack.svg" width="100%" alt="Architecture &amp; Core Capabilities" />
+</p>
 
 <br/>
 
-<a href="https://github.com/kbimsara/JobScrapper"><img src="./assets/repo-01.svg" width="100%" alt="JobScrapper" /></a>
-<a href="https://github.com/kbimsara/todo_infrastructure"><img src="./assets/repo-02.svg" width="100%" alt="todo_infrastructure" /></a>
-<a href="https://github.com/kbimsara/Z-ScoreUniFinder"><img src="./assets/repo-03.svg" width="100%" alt="Z-ScoreUniFinder" /></a>
+<a href="https://api.github.com/repos/kbimsara/todo_infrastructure"><img src="./assets/repo-01.svg" width="100%" alt="todo_infrastructure" /></a>
+<a href="https://api.github.com/repos/kbimsara/lms-infrastructure"><img src="./assets/repo-02.svg" width="100%" alt="lms-infrastructure" /></a>
+<a href="https://api.github.com/repos/kbimsara/JobScrapper"><img src="./assets/repo-03.svg" width="100%" alt="JobScrapper" /></a>
+<a href="https://api.github.com/repos/kbimsara/Z-ScoreUniFinder"><img src="./assets/repo-04.svg" width="100%" alt="Z-ScoreUniFinder" /></a>
 
 <br/>
 
@@ -25,4 +35,4 @@ The sky above is the sky over Kalutara right now. The garden grows with my contr
   <img src="./assets/growing-season.svg" width="100%" alt="Growing Season — 26 Weeks Contribution Activity" />
 </p>
 
-<sub>Living Scene · the sky follows the real weather in Kalutara · auto-updated via GitHub Actions</sub>
+<sub>Living Scene · live Kalutara weather &amp; GitHub engineering telemetry · auto-updated via GitHub Actions · <a href="https://kbimsara.dev/">kbimsara.dev</a></sub>
